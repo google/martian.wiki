@@ -1,5 +1,3 @@
-# Modifier Reference
-
 Martian uses the term `Modifier` to refer to any struct that implements the
 `Modifier` interface and that can be registered into the parsing system. Think
 of a `Modifier` as anything that has access to the request or response before

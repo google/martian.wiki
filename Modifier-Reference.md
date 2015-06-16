@@ -8,8 +8,6 @@ For a more detailed explanation of the `Modifier` interface,
 please refer to the [Modifers All The Way Down](index.md/#modifiers)
 section.
 
-[TOC]
-
 ## Modifiers
 Modifiers are able to mutate a request, a response or both.
 

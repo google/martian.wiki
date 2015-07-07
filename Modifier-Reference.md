@@ -10,11 +10,11 @@ Modifiers are able to mutate a request, a response or both.
 ### Logging
 The `log.Logger` logs requests and responses to `stdout`. The logger may be used in combination with filters, groups, etc. for finer logging control. The body of requests and responses are not logged for performance reasons (chunked encoding).
 
-{
-  "log.Logger": {
-    "scope": ["request", "response"]
-  }
-}
+    {
+      "log.Logger": {
+        "scope": ["request", "response"]
+      }
+    }
 
 Example configuration for logging requests and responses:
 

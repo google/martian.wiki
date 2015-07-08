@@ -92,16 +92,12 @@ Example configuration that sets the HTTP status of responses to `200`:
     }
 
 ### URL
-The `martianurl.Modifier` modifies the URL on a request.
+The `url.Modifier` modifies the URL on a request.
 
-Please note that the `name` of this modifier is `martianurl.Modifier` and not
-`url.Modifier`.
-
-Example configuration that redirects requests to
-`https://www.google.com/proxy?testing=true`
+Example configuration that redirects requests to `https://www.google.com/proxy?testing=true`
 
     {
-      "martianurl.Modifier": {
+      "url.Modifier": {
         "scope": ["request"],
         "scheme": "https",
         "host": "www.google.com",
@@ -349,7 +345,7 @@ Example configuration that records an error for each request that is not for
 `https://www.martian.proxy/testing?test=true`:
 
     {
-      "martianurl.Verifier": {
+      "url.Verifier": {
         "scope": ["request"],
         "scheme": "https",
         "host": "www.martian.proxy",

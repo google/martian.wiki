@@ -177,7 +177,7 @@ deletes any `X-Martian` headers on requests:
       }
     }
 
-## Filters{#filters}
+## Filters
 Filters execute contained modifiers if the defined conditional is met.
 
 ### Header

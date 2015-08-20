@@ -106,6 +106,17 @@ Example configuration that redirects requests to `https://www.google.com/proxy?t
       }
     }
 
+### Message Body
+The `body.Modifier` modifies the body of a request or response. Additionally, it will modify the following headers to ensure proper transport: `Content-Type`, `Content-Length`, `Content-Encoding`. The body is expected to be uncompressed and Base64 encoded.
+
+    {
+      "body.Modifier": {
+        "scope": ["request", "response"],
+        "contentType": "plain/text; charset=utf-8",
+        "body": "TWFydGlhbiBpcyBhd2Vzb21lIQ=="
+      }
+    }
+
 ## Groups
 Groups hold lists of modifiers (or filters, or groups) that are executed in a
 particular order.

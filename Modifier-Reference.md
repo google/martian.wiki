@@ -112,7 +112,7 @@ The `body.Modifier` modifies the body of a request or response. Additionally, it
     {
       "body.Modifier": {
         "scope": ["request", "response"],
-        "contentType": "plain/text; charset=utf-8",
+        "contentType": "text/plain; charset=utf-8",
         "body": "TWFydGlhbiBpcyBhd2Vzb21lIQ=="
       }
     }

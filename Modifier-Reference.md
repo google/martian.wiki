@@ -8,13 +8,16 @@ response is actually mutated).
 Modifiers are able to mutate a request, a response or both.
 
 ### Logging
-The `log.Logger` logs requests and responses to `stdout`. The logger may be used in combination with filters, groups, etc. for finer logging control. The body of requests and responses are not logged for performance reasons (chunked encoding).
+The `log.Logger` logs requests and responses to `stdout`. The logger may be used in combination with filters, groups, etc. for finer logging control. The body of requests and responses are logged by default, optionally decompressing and dechunking them if `decode` is set to `true`.
 
-Example configuration for logging requests and responses:
+This may impact performance as the entire message body must be loaded into memory. For cases where this performance impact may be prohibitive (streaming video) the `headersOnly` key may be used to skip logging the body.
+
+Example configuration for logging requests and responses with decoded message bodies:
 
     {
       "log.Logger": {
-        "scope": ["request", "response"]
+        "scope": ["request", "response"],
+        "decode": true
       }
     }
 
